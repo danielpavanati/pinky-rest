@@ -45,8 +45,7 @@ Creator: run `usia\setup.exe` as administrator, then sign out and back in.
 
 ## Running
 
-1. Download the Windows binaries from
-   [kanata's releases](https://github.com/jtroo/kanata/releases).
-2. Run `pinky-rest.bat`. It looks for kanata at
-   `C:\kanata\windows-binaries-x64\kanata_windows_tty_winIOv2_cmd_allowed_x64.exe`;
-   set the `KANATA` environment variable to point somewhere else.
+Run `pinky-rest.bat`. It uses the kanata 1.12.0 binary bundled here
+(`kanata_windows_tty_winIOv2_cmd_allowed_x64.exe`, from
+[kanata's releases](https://github.com/jtroo/kanata/releases), LGPL-3.0);
+set the `KANATA` environment variable to use a different one.
