@@ -1,0 +1,72 @@
+(defcfg
+  process-unmapped-keys (all-except lctl)
+  windows-altgr add-lctl-release
+)
+
+(defsrc
+  ;
+  /
+)
+
+(deflayermap (base)
+  ; (layer-while-held mod)
+  / (multi lctl lalt)
+  
+  ;; Moved modifiers
+  apos lctl
+
+  [ esc
+)
+
+(deflayermap (mod)
+  ;; Top row: esc f1..f12 -> ` 1..0 - =
+  ` esc
+  1 f1
+  2 f2
+  3 f3
+  4 f4
+  5 f5
+  6 f6
+  7 f7
+  8 f8
+  9 f9
+  0 f10
+  - f11
+  = f12
+
+  ;; Tab, brackets and backslash
+  q tab
+  w [
+  e ]
+  r \
+
+  ;; Numpad shifted one key left
+  t 7
+  y 8
+  u 9
+  g 4
+  h 5
+  j 6
+  b 1
+  n 2
+  m 3
+  i 0
+
+  ;; Backspace (del with AltGr), minus, equals
+  o bspc
+  c -
+  v =
+
+  ;; Home / End
+  z home
+  x end
+
+  ;; Home row left
+  a `
+  s '
+  d /
+  f ;
+
+  ;; Space
+  spc ret
+)
