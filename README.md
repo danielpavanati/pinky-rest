@@ -11,7 +11,8 @@ Alternate)", from keyboards.jargon-file.org: an AltGr international layout, wher
 AltGr gives accented letters and symbols without dead keys getting in the way.
 The site is gone; the original layout file is
 [archived here](https://web.archive.org/web/20051219123502id_/http://keyboards.jargon-file.org:80/altinter.klc).
-Build and install it with Microsoft Keyboard Layout Creator.
+`usia/` holds an installer built from that file with Microsoft Keyboard Layout
+Creator: run `usia\setup.exe` as administrator, then sign out and back in.
 
 `windows-altgr add-lctl-release` in the config keeps AltGr working through kanata.
 
