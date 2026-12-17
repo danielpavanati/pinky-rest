@@ -23,7 +23,7 @@ Creator: run `usia\setup.exe` as administrator, then sign out and back in.
 | Key        | Becomes     |
 | ---------- | ----------- |
 | `;` (hold) | `mod` layer |
-| `/`        | Ctrl+Alt    |
+| `/`        | AltGr       |
 | `'`        | Left Ctrl   |
 | `[`        | Esc         |
 

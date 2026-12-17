@@ -10,7 +10,7 @@
 
 (deflayermap (base)
   ; (layer-while-held mod)
-  / (multi lctl lalt)
+  / ralt
   
   ;; Moved modifiers
   apos lctl
